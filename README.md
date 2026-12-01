@@ -61,6 +61,8 @@ Radiophonist, this enables me to communicate with the control tower of an airpor
 
 ---
 # My PGP Public Key 🔑
+<center>
+
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -89,7 +91,5 @@ iKu29r8vUUVdZsRftrKWr1Ip9QY=
 =XaeH
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-
-
-
+</center>
 </div>
